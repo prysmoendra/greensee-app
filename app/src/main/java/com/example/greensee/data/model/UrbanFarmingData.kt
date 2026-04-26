@@ -17,3 +17,6 @@ data class UrbanFarmingData(
     val satuan: String = "orang"
 )
 
+
+
+
